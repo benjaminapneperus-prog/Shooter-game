@@ -1,0 +1,5 @@
+- 2026-12-01T10:37:48Z Pollinations Classic API, prompt: "scientific natural history plate, a swallowtail butterfly with wings of etched brass and copper gear wheels, exposed brass clockwork and gears, fine ink linework with subtle watercolor wash, aged cream paper background, muted sepia brass copper palette, symmetrical centered composition, single specimen, small numbered annotation labels, wide empty margins, museum engraving, highly detailed, no text title"
+  - v1.jpg (seed-kald 1)
+  - v2.jpg (seed-kald 2)
+  - v3.jpg (seed-kald 3)
+  - v4.jpg (seed-kald 4)

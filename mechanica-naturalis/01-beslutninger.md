@@ -13,3 +13,4 @@
 | 2026-12-01 | Virksomhedsform: enkeltmandsvirksomhed (ejer registrerer på virk.dk, frivillig moms) | Ejers valg, gratis opstart | Ejer |
 | 2026-12-01 | Billedgenerering: ejer ønsker OpenAI-nøgle; findes ikke i miljøet – afventer sikker indlæsning (grænse foreslået 20 €) | Nøgler må ikke i chat | Afventer |
 | 2026-12-01 | Webshop-skelet: Next.js 15, Stripe Checkout (server-side prisberegning), Prodigi-API via Stripe-webhook (dry-run uden nøgle) | Spor B. Prodigi valgt foreløbigt pga. indrammede prints + API; endeligt valg efter prøvetryk | Delegeret |
+| 2026-12-01 | Billedgenerering: Pollinations.ai (gratis) testet; hosts tilladt i miljøet. Resultat: 649×908 px, vandmærke, svag mekanik → kun egnet som konceptskitser | Ejer bad om gratis løsning før Canva | Ejer |
