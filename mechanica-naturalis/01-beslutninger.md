@@ -9,3 +9,6 @@
 | 2026-12-01 | B5: Domæne `mechanica-naturalis.com` (ledighed ikke tjekket, intet købt) | Mit forslag | Ejer (delegeret) |
 
 **Åbent:** CVR/virksomhedsform (ejer skal oplyse), domænekøb, POD-prøvetryk – kræver godkendelse før betaling.
+
+| 2026-12-01 | Virksomhedsform: enkeltmandsvirksomhed (ejer registrerer på virk.dk, frivillig moms) | Ejers valg, gratis opstart | Ejer |
+| 2026-12-01 | Billedgenerering: ejer ønsker OpenAI-nøgle; findes ikke i miljøet – afventer sikker indlæsning (grænse foreslået 20 €) | Nøgler må ikke i chat | Afventer |
