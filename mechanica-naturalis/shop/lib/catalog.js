@@ -8,11 +8,11 @@ export const FRAMES = ['none', 'black', 'oak', 'white'];
 
 export const PRODUCTS = [
   { slug: 'scarabaeus-horologius', title: 'Scarabaeus Horologius', series: 'Insecta Automata',
-    blurb: 'A scarab beetle whose carapace opens onto a brass escapement.', image: '/placeholder.svg' },
+    blurb: 'A scarab beetle whose carapace opens onto a brass escapement.', image: '/img/scarabaeus-horologius.jpg' },
   { slug: 'libellula-mechanica', title: 'Libellula Mechanica', series: 'Insecta Automata',
-    blurb: 'A dragonfly with spring-steel wings and a mainspring thorax.', image: '/placeholder.svg' },
+    blurb: 'A dragonfly with spring-steel wings and a mainspring thorax.', image: '/img/libellula-mechanica.jpg' },
   { slug: 'papilio-automaton', title: 'Papilio Automaton', series: 'Insecta Automata',
-    blurb: 'A swallowtail rendered in etched brass and copper gears.', image: '/placeholder.svg' },
+    blurb: 'A swallowtail rendered in etched brass and copper gears.', image: '/img/papilio-automaton.jpg' },
 ];
 
 export const getProduct = (slug) => PRODUCTS.find((p) => p.slug === slug);
