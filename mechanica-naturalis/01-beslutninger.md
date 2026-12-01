@@ -1,0 +1,11 @@
+# Beslutningslog
+
+| Dato | Beslutning | Begrundelse | Godkendt af |
+|---|---|---|---|
+| 2026-12-01 | B1: Koncept *Mechanica Naturalis*, 12 motiver / 3 serier | Plan v0.1 | Ejer ("kører med dine valg") |
+| 2026-12-01 | B2: AI-genereret kunst, redigeret af ejer | Ejers valg. Se `02-kunstproces.md` for dokumentation af menneskelig indsats | Ejer |
+| 2026-12-01 | B3: Selvbygget webshop (Next.js + Stripe + POD-API) | Udviklingstid er ikke en begrænsning; lavest faste omkostninger | Ejer (delegeret) |
+| 2026-12-01 | B4: Budgetloft 1.000 € de første 3 mdr. | Mit forslag, ejer kører med mine valg | Ejer (delegeret) |
+| 2026-12-01 | B5: Domæne `mechanica-naturalis.com` (ledighed ikke tjekket, intet købt) | Mit forslag | Ejer (delegeret) |
+
+**Åbent:** CVR/virksomhedsform (ejer skal oplyse), domænekøb, POD-prøvetryk – kræver godkendelse før betaling.
